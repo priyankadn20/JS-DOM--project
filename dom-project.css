@@ -1,0 +1,22 @@
+body {
+    margin: 0;
+    height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#to-do-app {
+    border: 1px solid rgb(123, 122, 122);
+    padding: 20px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.3);
+    width: 500px;
+    background-color: #cfcfcf;
+    gap: 20px;
+}
+
+.lists-container{
+    display: flex;
+    gap: 50px;
+}

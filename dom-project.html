@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <link rel="stylesheet" href="dom-project.css" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <section id="to-do-app">
+      <h1 id="header" class="header">To Do App</h1>
+      <form class="new-task-container box">
+        <label for="new-task">New Task:</label>
+        <input type="text" id="new-task" name="task" required />
+        <input type="submit" value="Add Task" />
+      </form>
+      <div class="lists-container">
+        <div class="todo-list box">
+          <h2>Incomplete Task List</h2>
+          <ul id="items">
+            <li class="item">
+              <input type="checkbox" />
+              <label>Sample Task</label>
+            </li>
+            <li class="item">
+              <input type="checkbox" />
+              <label>Another Task</label>
+            </li>
+            <li class="item">
+              <input type="checkbox" />
+              <label>More Tasks</label>
+            </li>
+          </ul>
+        </div>
+
+        <div class="completed-list box">
+          <h2>Completed Task List</h2>
+          <ul >
+            <li class="item">
+              Task Name <button class="delete">Delete</button>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <script src="dom-project.js"></script>
+  </body>
+</html>
